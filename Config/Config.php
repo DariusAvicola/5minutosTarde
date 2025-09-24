@@ -1,7 +1,7 @@
 <?php 
 	ini_set('display_errors',1);
 	error_reporting(E_ALL & ~E_NOTICE & ~E_DEPRECATED);
-	const BASE_URL = "http://192.168.0.108/proyecto";
+	const BASE_URL = "http://25.42.212.201/proyecto";
 
 	//Zona horaria
 	date_default_timezone_set('America/Caracas'); 

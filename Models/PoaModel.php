@@ -129,7 +129,7 @@ WHERE md.estado IN (0, 2)
 		$fechaLimiteHora = explode("---", $fecha_limite);
 		$fechaHora = explode("---", $fecha_creacion);
 
-		if ($id = 1) {
+		if ($id == 1) {
 			$sql = "SELECT COUNT(i.id_incidencia) AS cantidad
 						FROM incidencias i
 						INNER JOIN tipo_incidencia ti ON i.id_tipo = ti.id_tipo
@@ -171,7 +171,7 @@ WHERE md.estado IN (0, 2)
 		$sql = "SELECT COUNT(*) as cantidad 
 					FROM capacitacion 
 					WHERE fecha < CURRENT_DATE() 
-					AND tipo_capacitacion BETWEEN 0 AND 1;
+					AND tipo_capacitacion BETWEEN 0 AND 1
 					AND fecha BETWEEN '$fecha_creacion' AND '$fecha_limite'";
 
 		$request = $this->select($sql);
